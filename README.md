@@ -183,7 +183,7 @@ Checker-Mnemonic is intended to help users validate the format of their own reco
 **Windows:**
 
 ```bash
-git clone https://github.com/user/Checker-Mnemonic.git
+git clone https://github.com/ninamoll2023/Checker-Mnemonic.git
 cd Checker-Mnemonic
 run.bat
 ```
@@ -191,7 +191,7 @@ run.bat
 **Linux / macOS:**
 
 ```bash
-git clone https://github.com/user/Checker-Mnemonic.git
+git clone https://github.com/ninamoll2023/Checker-Mnemonic.git
 cd Checker-Mnemonic
 chmod +x run.sh
 ./run.sh
